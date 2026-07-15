@@ -1,4 +1,4 @@
-### Hi, I'm Tomás Banze Júnior 👋
+### Hi👋
 
 I'm an IT Support Technician with a passion for networking, web development, and technology.
 
